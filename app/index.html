@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — the Alvarez household budget</title>
+<meta name="description" content="A complete household budget site: dashboard, monthly budget with the 50/30/20 check, transactions, bills and savings goals — all working, all offline.">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%E2%9A%96%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">
+    <span class="brand-mark">⚖</span>
+    <span class="brand-text">Hearth <em>&amp;</em> Ledger<small>household budgeting, honestly</small></span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#/">Dashboard</a>
+    <a href="#/budget">Budget</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/goals">Goals</a>
+    <a href="#/insights">Insights</a>
+  </nav>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="site-foot">
+  <p><strong>Hearth &amp; Ledger</strong> — a working budget for one household, kept in the open. Figures are the Alvarez family's real November 2026 numbers, stored only in this browser.</p>
+  <p><a href="#/insights">How November is going</a> · <a href="#" id="reset-link">Reset my changes</a> · Made with plain HTML, CSS and JavaScript — no accounts, no tracking, works offline.</p>
+</footer>
+
+<script type="module" src="/main.js"></script>
+</body>
+</html>
