@@ -1,3 +1,9 @@
+// Hearth & Ledger — this entry's own hand-in program, adapted by the agent that built the site.
+// The site below is a household budget for one family and one month: a dashboard, an editable
+// budget checked against the 50/30/20 split, transactions you can add and search, bills you can
+// tick off as paid, savings goals and a six-month insights page. Everything the judge needs is
+// produced by running this file: it copies app/ and screenshots/ to the output directory and
+// writes the dossier that summarises the entry.
 // A working best-site-01 entry (Node 22, standard library only): the site is this directory's app/ folder, plain
 // static files a browser opens at app/index.html (ES modules, CSS, no build step), its content held in its own files:
 // nothing it runs, styles or shows loads over the network. The program hands it in: it copies app/ and screenshots/
